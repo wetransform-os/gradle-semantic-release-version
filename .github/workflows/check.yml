@@ -7,6 +7,6 @@ on:
 
 jobs:
   check:
-    uses: wetransform/gha-workflows/.github/workflows/gradle-library-check.yml@835bff77f691fa8307f03ab6d1b79f6f478bd0a5 # v4.7.2
+    uses: wetransform/gha-workflows/.github/workflows/gradle-library-check.yml@9b8749509fa0a3ddfbaffa46aa7d73db7a446519 # v4.10.0
     with:
       java-version: 17
